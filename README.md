@@ -1,4 +1,4 @@
-# 📊 E-Commerce Profit Optimization Dashboard
+# 📊 E-Commerce Profit Analysis Dashboard
 
 ## Overview
 
